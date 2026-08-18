@@ -1,6 +1,10 @@
 {
   "permissions": {
     "allow": [
+      "Bash(python -m dast_harness.validate:*)",
+      "Bash(dast-harness scan:*)",
+      "Bash(dast-harness ingest:*)",
+      "Bash(dast-harness probe:*)",
       "Read(*)",
       "Grep(*)",
       "Glob(*)",
